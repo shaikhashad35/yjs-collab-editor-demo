@@ -1,0 +1,159 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+.collaborative-editor {
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.status-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  padding: 5px 10px;
+  background: #f5f5f5;
+  border-radius: 4px;
+}
+
+.connection-status {
+  font-weight: 500;
+}
+
+.connection-status.connected {
+  color: #2ecc71;
+}
+
+.connection-status.disconnected {
+  color: #e74c3c;
+}
+
+.active-users {
+  color: #666;
+  font-size: 0.9em;
+}
+
+.user-badge {
+  display: inline-block;
+  padding: 2px 8px;
+  margin: 0 4px;
+  border-radius: 12px;
+  font-size: 0.9em;
+}
+
+.remote-cursor {
+  position: absolute;
+  transition: all 0.1s ease;
+  pointer-events: none;
+  animation: blink 1s infinite;
+}
+
+.remote-cursor-label {
+  transition: all 0.1s ease;
+  white-space: nowrap;
+  font-size: 12px;
+  transform: translateY(-100%);
+  pointer-events: none;
+  user-select: none;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+.editor-content {
+  background: white;
+  position: relative;
+  overflow: visible;
+}
+
+.editor-wrapper {
+  position: relative;
+  margin: 10px 0;
+}
+
+.cursor-container {
+  position: absolute;
+  top: 10px; /* match editor padding */
+  left: 10px;
+  right: 10px;
+  bottom: 10px;
+  pointer-events: none;
+  z-index: 10;
+}
+
+.remote-cursor {
+  position: absolute;
+  pointer-events: none;
+  z-index: 2;
+  transition: all 0.1s ease;
+}
+
+.remote-cursor-caret {
+  position: absolute;
+  width: 2px;
+  height: 1.2em;
+  background-color: inherit;
+  animation: blink 1s infinite;
+}
+
+.remote-cursor-flag {
+  position: absolute;
+  top: -20px;
+  left: 0;
+  padding: 2px 6px;
+  border-radius: 3px;
+  font-size: 12px;
+  white-space: nowrap;
+  pointer-events: none;
+  user-select: none;
+  z-index: 3;
+  transform: translateY(-100%);
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
